@@ -1,15 +1,15 @@
-﻿# AI Stock Report Generator
+# AI Stock Report Generator
 
 `ai-stock-report-generator` 是一個給 Claude / Codex 使用的 Agent Skill，用來把台股代號轉成完整的財務模型、投資分析簡報與技術圖表。它的核心目標不是直接給買賣建議，而是把公開資料整理成可稽核、可調整、可教學展示的分析素材。
 
-> 目前技能名稱：`model-up`
+> 目前技能名稱：`ai-stock-report-generator`
 
 ## 這個 Skill 會做什麼
 
 輸入一個台股代號，例如：
 
 ```text
-2303 //model-up
+2303 //ai-stock-report-generator
 ```
 
 或用自然語言：
@@ -95,43 +95,43 @@ PPTX 內容至少包含：
 
 ### Codex
 
-把 `skills/model-up/SKILL.md` 放到：
+把 `skills/ai-stock-report-generator/SKILL.md` 放到：
 
 ```text
-~/.codex/skills/model-up/SKILL.md
+~/.codex/skills/ai-stock-report-generator/SKILL.md
 ```
 
 Windows 範例：
 
 ```powershell
-New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills\model-up"
-Copy-Item .\skills\model-up\SKILL.md "$env:USERPROFILE\.codex\skills\model-up\SKILL.md" -Force
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills\ai-stock-report-generator"
+Copy-Item .\skills\ai-stock-report-generator\SKILL.md "$env:USERPROFILE\.codex\skills\ai-stock-report-generator\SKILL.md" -Force
 ```
 
 重啟 Codex 後使用：
 
 ```text
-2303 //model-up
+2303 //ai-stock-report-generator
 ```
 
 ### Claude Code
 
-把 `skills/model-up/SKILL.md` 放到專案或使用者的 Claude skills 目錄，例如：
+把 `skills/ai-stock-report-generator/SKILL.md` 放到專案或使用者的 Claude skills 目錄，例如：
 
 ```text
-.claude/skills/model-up/SKILL.md
+.claude/skills/ai-stock-report-generator/SKILL.md
 ```
 
 或：
 
 ```text
-~/.claude/skills/model-up/SKILL.md
+~/.claude/skills/ai-stock-report-generator/SKILL.md
 ```
 
 使用時輸入：
 
 ```text
-使用 model-up，幫我產出 2303 的財務模型與投資簡報
+使用 ai-stock-report-generator，幫我產出 2303 的財務模型與投資簡報
 ```
 
 ## 官方格式參考
